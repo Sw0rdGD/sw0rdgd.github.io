@@ -1,0 +1,45 @@
+<html>
+<head>
+    <!--<script type="module" src="main.js" ></script>-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="form" onsubmit="">
+        <!--<label for="apiid">Enter your Steam API Id:</label><br>
+        <input type="text" id="apiid" name="apiid"/>
+        <input type="button" id="apiid-save" name="apiid-save" value="Save" />
+        <input type="button" id="apiid-load" name="apiid-load" value="Load" />
+        <input type="button" id="apiid-delete" name="apiid-delete" value="Delete" />
+        <br>-->
+
+        <label for="steamid">Enter the player's SteamID64:</label><br>
+        <input type="number" id="steamid" name="steamid"/><br>
+
+        <label for="type">Item Type:</label>
+        <input type="radio" id="objector" name="type" value="0"/>
+        <label for="objector">Conscientious Objector</label>
+        <input type="radio" id="flair" name="type" value="1"/>
+        <label for="flair">Flair!</label>
+        <input type="radio" id="photo_badge" name="type" value="2"/>
+        <label for="photo_badge">Photo Badge</label>
+        <input type="radio" id="clan_pride" name="type" value="3"/>
+        <label for="clan_pride">Clan Pride</label><br>
+
+        <input type="submit"/>
+    </form>
+
+    <div style="fill: lightgray; border-radius: 5px; border-style: solid; background-color: lightgray; white-space: pre">
+        <h1>Output:</h1>
+        <p style="margin: 0" id="out"></p>
+    </div>
+    <br />
+    <div style="border-radius: 5px; border-color: black; border-style:solid; background-color: hsl(0, 0%, 90%); white-space: pre; line-height: 1em">
+        <h3>How to get a player's SteamID64:</h3>
+        <p>First, try going to the player's profile page and looking at the website URL</p>
+        <p>It should look something like "https://steamcommunity.com/profiles/7656119**********/"</p>
+        <p>If it does, the number at the end is the SteamID64. If it doesn't, copy what is there instead of the number into <a target="_blank" href="https://steamid.io">steamid.io</a></p>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

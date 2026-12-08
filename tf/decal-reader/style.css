@@ -1,0 +1,35 @@
+div {
+    line-padding: 5px;
+    display: flex;
+    flex-direction: column;
+    padding: 1em;
+}
+
+div p img {
+    display: flex;
+}
+
+div p {
+    margin: 0;
+    padding: 0.25em;
+}
+
+div h1,
+div h3 {
+    margin: 0;
+    padding: 0;
+}
+
+div > h3 {
+    margin: 0 0 0.5em 0;
+}
+
+
+img {
+    transition: filter 0.3s ease;
+    cursor: pointer;
+}
+
+.blurred {
+    filter: blur(10px);
+}
